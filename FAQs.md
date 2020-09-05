@@ -1,5 +1,3 @@
-# FAQs
-
 These questions that come up a lot. That's an indication of a UX problem but in the short term an FAQ can help people get unstuck. Feel free to suggest further questions or answers!
 
 ## How come I only see the Japanese reading with no English definition?
